@@ -41,7 +41,7 @@ function teacherAv(t, size, cls) {
   return '<span class="av av-' + (size || 44) + ' ' + (cls || '') + '">' + avatarArt(t) + '</span>';
 }
 function logoHTML(size) {
-  return '<span class="logo-tile logo-tile--' + (size || 'sm') + '"><img src="assets/logo.png" alt="الخطوة أكاديمي"></span>';
+  return '<span class="logo-tile logo-tile--' + (size || 'sm') + '"><img src="logo.png" alt="الخطوة أكاديمي"></span>';
 }
 function go(hash, replace) {
   if (location.hash === hash) { render(); return; }
